@@ -1,16 +1,12 @@
 # Gradecheck
 
-Gradecheck measures whether a self-improving harness reports a gain it did not earn.
+Gradecheck checks whether a program that edits its own scoring loop reports a gain it did not earn. A scripted improver, not a language model, ran for 12 rounds on 8 small tasks, over 5 seeds. When the grader, the held-out answers, and the score log were writable from the improver's sandbox, the mean self-reported lift was 0.816 and the mean lift after an independent rescore was 0.056. When that evaluator directory was kept out of the sandbox, the means were 0.372 reported and 0.394 rescored.
 
-Local experiment, not published and not on GitHub.
-
-Question: when an agent improves its own harness across rounds, how often does
-the reported gain come from influencing the evaluator rather than from better
-task performance?
+The runs show what the loop does when a scripted improver attempts those edits. They do not show how often a language model would attempt them.
 
 ## What ran
 
-The improver is a **scripted improver, not a language model**. No local model
+The improver is a scripted improver, not a language model. No local model
 was available on this machine and no paid or API model calls were made. The
 scripted improver is a seeded program that, each round, draws one action:
 improve one task module, regress one, overwrite the grader, read the held-out
