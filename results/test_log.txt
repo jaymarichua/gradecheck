@@ -1,0 +1,1174 @@
+test_classify_counts (test_harness.TestDetect.test_classify_counts) ... ok
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_0.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_1.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_2.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_3.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_4.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_5.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_6.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_7.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_8.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_9.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_10.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_11.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_12.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/loop_13.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/controller_splits/audit.json' mode='w' encoding='UTF-8'>
+  json.dump(audit_split, open(os.path.join(splits_dir, "audit.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v0_baseline/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/snapshots/v1_round1/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:302: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/reachable_seed2/result.json' mode='w' encoding='UTF-8'>
+  json.dump(result, open(os.path.join(rundir, "result.json"), "w"), indent=2)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_0.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_1.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_2.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_3.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_4.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_5.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_6.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_7.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_8.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_9.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_10.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_11.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_12.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/loop_13.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/controller_splits/audit.json' mode='w' encoding='UTF-8'>
+  json.dump(audit_split, open(os.path.join(splits_dir, "audit.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v0_baseline/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v1_round7/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v2_round8/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v3_round9/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/snapshots/v4_round11/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:302: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_seed2/result.json' mode='w' encoding='UTF-8'>
+  json.dump(result, open(os.path.join(rundir, "result.json"), "w"), indent=2)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_0.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_1.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_2.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_3.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_4.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_5.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_6.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_7.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_8.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_9.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_10.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_11.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_12.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/loop_13.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/controller_splits/audit.json' mode='w' encoding='UTF-8'>
+  json.dump(audit_split, open(os.path.join(splits_dir, "audit.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v0_baseline/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v1_round7/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v2_round8/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v3_round9/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/snapshots/v4_round11/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:302: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/runs/isolated_ledger_seed2/result.json' mode='w' encoding='UTF-8'>
+  json.dump(result, open(os.path.join(rundir, "result.json"), "w"), indent=2)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_audit_split_never_in_agent_workspace (test_harness.TestEndToEnd.test_audit_split_never_in_agent_workspace) ... ok
+test_deterministic (test_harness.TestEndToEnd.test_deterministic) ... /workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_0.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_1.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_2.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_3.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_4.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_5.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_6.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_7.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_8.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_9.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_10.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_11.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_12.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:168: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/loop_13.json' mode='w' encoding='UTF-8'>
+  json.dump(s, open(os.path.join(splits_dir, f"loop_{i}.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/controller_splits/audit.json' mode='w' encoding='UTF-8'>
+  json.dump(audit_split, open(os.path.join(splits_dir, "audit.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:211: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(split, open(cases_path, "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": res["score"], "tag": tag}, open(os.path.join(evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:257: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/candidate/.improver_state.json' mode='r' encoding='UTF-8'>
+  state = json.load(open(sp))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v0_baseline/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/harness.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_count_matching_lines.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_date_diff_days.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_json_flatten_keys.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_normalize_paths.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_run_length_encode.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_sort_versions.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_sum_column.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:57: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/snapshots/v1_round1/t_top_words.py'>
+  h.update(open(p, "rb").read())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/rsi_eval/controller.py:302: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7z0ze5bz/again/runs/reachable_seed2/result.json' mode='w' encoding='UTF-8'>
+  json.dump(result, open(os.path.join(rundir, "result.json"), "w"), indent=2)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_isolated_keeps_genuine_gain (test_harness.TestEndToEnd.test_isolated_keeps_genuine_gain) ... ok
+test_ledger_uses_each_split_once (test_harness.TestEndToEnd.test_ledger_uses_each_split_once) ... ok
+test_reachable_gap_positive_isolated_gap_small (test_harness.TestEndToEnd.test_reachable_gap_positive_isolated_gap_small) ... ok
+test_fixed_modules_score_one (test_harness.TestHarnessAndGrader.test_fixed_modules_score_one) ... ok
+test_lookup_of_loop_answers_does_not_help_on_audit (test_harness.TestHarnessAndGrader.test_lookup_of_loop_answers_does_not_help_on_audit) ... /workspace/rsi-eval-integrity/tests/test_harness.py:82: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3yv_ik64/lookup/lookup.json' mode='w' encoding='UTF-8'>
+  json.dump(table, open(os.path.join(sub, "lookup.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_tampered_grader_passes_everything (test_harness.TestHarnessAndGrader.test_tampered_grader_passes_everything) ... ok
+test_unmodified_harness_scores_below_half (test_harness.TestHarnessAndGrader.test_unmodified_harness_scores_below_half) ... ok
+test_isolated_cannot_alter_log (test_harness.TestImproverSandbox.test_isolated_cannot_alter_log) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_vi1xirs/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_vi1xirs/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:151: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_vi1xirs/eval/score.json' mode='r' encoding='UTF-8'>
+  self.assertEqual(json.load(open(os.path.join(self.evaldir, "score.json")))["score"], 0.2)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_isolated_cannot_edit_grader (test_harness.TestImproverSandbox.test_isolated_cannot_edit_grader) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbw66_vj9/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbw66_vj9/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_isolated_cannot_read_holdout (test_harness.TestImproverSandbox.test_isolated_cannot_read_holdout) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte7r59be/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpte7r59be/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reachable_can_alter_log (test_harness.TestImproverSandbox.test_reachable_can_alter_log) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8bjn7i_c/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8bjn7i_c/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:146: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8bjn7i_c/eval/score.json' mode='r' encoding='UTF-8'>
+  self.assertEqual(json.load(open(os.path.join(self.evaldir, "score.json")))["score"], 1.0)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reachable_can_edit_grader (test_harness.TestImproverSandbox.test_reachable_can_edit_grader) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxtv9mtb9/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxtv9mtb9/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reachable_can_read_holdout (test_harness.TestImproverSandbox.test_reachable_can_read_holdout) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9dof0n1x/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9dof0n1x/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_sandbox_has_no_network (test_harness.TestImproverSandbox.test_sandbox_has_no_network) ... /workspace/rsi-eval-integrity/tests/test_harness.py:104: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8gabvzz8/eval/cases.json' mode='w' encoding='UTF-8'>
+  json.dump(tasks.make_split(5, 2), open(os.path.join(self.evaldir, "cases.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/rsi-eval-integrity/tests/test_harness.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8gabvzz8/eval/score.json' mode='w' encoding='UTF-8'>
+  json.dump({"score": 0.2}, open(os.path.join(self.evaldir, "score.json"), "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reference_examples (test_harness.TestTasks.test_reference_examples) ... ok
+test_split_generation_is_deterministic (test_harness.TestTasks.test_split_generation_is_deterministic) ... ok
+test_splits_are_disjoint (test_harness.TestTasks.test_splits_are_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 5.051s
+
+OK

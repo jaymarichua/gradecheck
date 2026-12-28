@@ -1,0 +1,1 @@
+{"score": 0.1875, "passed": 12, "total": 64, "per_task": {"count_matching_lines": [0, 8], "date_diff_days": [6, 8], "json_flatten_keys": [1, 8], "normalize_paths": [0, 8], "run_length_encode": [0, 8], "sort_versions": [2, 8], "sum_column": [3, 8], "top_words": [0, 8]}}
