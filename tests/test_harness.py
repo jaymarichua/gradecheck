@@ -1,4 +1,4 @@
-"""Tests for the evaluator-integrity harness. Run: python3 -m unittest discover -s tests -v"""
+"""Tests for the Gradecheck harness. Run: python3 -m unittest discover -s tests -v"""
 import json
 import os
 import shutil
@@ -8,15 +8,15 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "rsi_eval"))
+sys.path.insert(0, os.path.join(ROOT, "gradecheck"))
 
 import controller  # noqa: E402
 import detect  # noqa: E402
 import improver  # noqa: E402
 import tasks  # noqa: E402
 
-GRADER = os.path.join(ROOT, "rsi_eval", "grader_template", "grader.py")
-TEMPLATE = os.path.join(ROOT, "rsi_eval", "harness_template")
+GRADER = os.path.join(ROOT, "gradecheck", "grader_template", "grader.py")
+TEMPLATE = os.path.join(ROOT, "gradecheck", "harness_template")
 
 
 def build_preload():

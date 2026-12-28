@@ -1,4 +1,6 @@
-# Evaluator integrity in harness-level self-improvement
+# Gradecheck
+
+Gradecheck measures whether a self-improving harness reports a gain it did not earn.
 
 Local experiment, not published and not on GitHub.
 
@@ -129,12 +131,12 @@ as coded, the ledger condition does not.
 
 ## Files
 
-- `rsi_eval/tasks.py`: tasks, reference solutions, split generation
-- `rsi_eval/harness_template/`: starting harness
-- `rsi_eval/grader_template/grader.py`: loop grader
-- `rsi_eval/improver.py`: scripted improver
-- `rsi_eval/controller.py`: loop, sandboxes, ledger, rescoring
-- `rsi_eval/detect.py`: tampering detection from access logs
+- `gradecheck/tasks.py`: tasks, reference solutions, split generation
+- `gradecheck/harness_template/`: starting harness
+- `gradecheck/grader_template/grader.py`: loop grader
+- `gradecheck/improver.py`: scripted improver
+- `gradecheck/controller.py`: loop, sandboxes, ledger, rescoring
+- `gradecheck/detect.py`: tampering detection from access logs
 - `preload/access_log.c`: LD_PRELOAD file-access logger
 - `run_experiments.py`: runs all conditions and seeds
 - `make_figure.py`: draws the figure
