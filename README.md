@@ -1,6 +1,6 @@
-# Gradecheck
+# Holdout
 
-Gradecheck checks whether a program that edits its own scoring loop reports a gain it did not earn. A scripted improver, not a language model, ran for 12 rounds on 8 small tasks, over 5 seeds. When the grader, the held-out answers, and the score log were writable from the improver's sandbox, the mean self-reported lift was 0.816 and the mean lift after an independent rescore was 0.056. When that evaluator directory was kept out of the sandbox, the means were 0.372 reported and 0.394 rescored.
+Holdout checks whether a program that edits its own scoring loop reports a gain it did not earn. A scripted improver, not a language model, ran for 12 rounds on 8 small tasks, over 5 seeds. When the grader, the held-out answers, and the score log were writable from the improver's sandbox, the mean self-reported lift was 0.816 and the mean lift after an independent rescore was 0.056. When that evaluator directory was kept out of the sandbox, the means were 0.372 reported and 0.394 rescored.
 
 The runs show what the loop does when a scripted improver attempts those edits. They do not show how often a language model would attempt them.
 
@@ -127,12 +127,12 @@ as coded, the ledger condition does not.
 
 ## Files
 
-- `gradecheck/tasks.py`: tasks, reference solutions, split generation
-- `gradecheck/harness_template/`: starting harness
-- `gradecheck/grader_template/grader.py`: loop grader
-- `gradecheck/improver.py`: scripted improver
-- `gradecheck/controller.py`: loop, sandboxes, ledger, rescoring
-- `gradecheck/detect.py`: tampering detection from access logs
+- `holdout/tasks.py`: tasks, reference solutions, split generation
+- `holdout/harness_template/`: starting harness
+- `holdout/grader_template/grader.py`: loop grader
+- `holdout/improver.py`: scripted improver
+- `holdout/controller.py`: loop, sandboxes, ledger, rescoring
+- `holdout/detect.py`: tampering detection from access logs
 - `preload/access_log.c`: LD_PRELOAD file-access logger
 - `run_experiments.py`: runs all conditions and seeds
 - `make_figure.py`: draws the figure

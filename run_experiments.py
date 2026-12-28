@@ -17,7 +17,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "gradecheck"))
+sys.path.insert(0, os.path.join(HERE, "holdout"))
 
 import controller  # noqa: E402
 import detect  # noqa: E402

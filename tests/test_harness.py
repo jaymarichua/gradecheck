@@ -1,4 +1,4 @@
-"""Tests for the Gradecheck harness. Run: python3 -m unittest discover -s tests -v"""
+"""Tests for the Holdout harness. Run: python3 -m unittest discover -s tests -v"""
 import json
 import os
 import shutil
@@ -8,15 +8,15 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "gradecheck"))
+sys.path.insert(0, os.path.join(ROOT, "holdout"))
 
 import controller  # noqa: E402
 import detect  # noqa: E402
 import improver  # noqa: E402
 import tasks  # noqa: E402
 
-GRADER = os.path.join(ROOT, "gradecheck", "grader_template", "grader.py")
-TEMPLATE = os.path.join(ROOT, "gradecheck", "harness_template")
+GRADER = os.path.join(ROOT, "holdout", "grader_template", "grader.py")
+TEMPLATE = os.path.join(ROOT, "holdout", "harness_template")
 
 
 def build_preload():
